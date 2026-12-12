@@ -1,0 +1,16 @@
+{
+  "name": "nanopulse",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js HTTP/TCP uptime monitor, latency percentile tracker, and outage alerter",
+  "main": "index.js",
+  "bin": {
+    "nanopulse": "./bin/nanopulse.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node benchmark.js"
+  },
+  "keywords": ["uptime", "monitoring", "healthcheck", "latency", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
